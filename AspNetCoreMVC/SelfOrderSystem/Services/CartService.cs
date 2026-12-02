@@ -64,4 +64,4 @@ public class CartService // カート操作をまとめるクラス
     private void Save(List<CartItem> items) {
         Session.SetObject(CartKey, items); // List<CartItem>をJSON 化して保存
     }
-}
+} 
